@@ -35,8 +35,9 @@
 
 ビルドは GitHub Actions（`.github/workflows/android.yml`）で行います。
 
-1. `npm ci` → `npm run build:app`（`www/` に Web ファイルをコピーし、`ads-config.js` と `build-info.js` を生成）→ `npx cap sync android` → `./gradlew assembleDebug`
+1. `npm ci` → `APP_PLATFORM=android npm run build:app`（`www/` に Web ファイルをコピーし、`ads-config.js` と `build-info.js` を生成）→ `npx cap sync android` → `./gradlew assembleDebug`
    - `build:app` は、Web 版だけの部分（Google Play へのリンクと、Web 版のシェアボタン〔𝕏・LINE・Facebook・リンクをコピー〕。HTML は `<!-- web-only -->`〜`<!-- /web-only -->`、JS は `// web-only:start`〜`// web-only:end`、CSS は `/* web-only:start */`〜`/* web-only:end */` で囲む）を取り除き、`play.google.com` などが残っていたらビルドを止める。iOS の審査で「審査中に隠した機能」（Guideline 5.6）と見なされないようにするため（techgymjp/chabudai と同じ方法）
+   - `APP_PLATFORM`（`android` / `ios`）が必須。その OS・そのモード（テスト / 本番）の広告ユニット ID だけを `scripts/ad-units.js` から `www/ads-config.js` に書き出し、ほかの OS だけの処理（`// android-only:start`〜`end` の戻るボタン、`// ios-only:start`〜`end` の ATT 確認）も取り除く。ほかの OS の広告 ID・`getPlatform`・Web 版用の OGP タグなどが残っていたらビルドを止める（Guideline 5.6 対策）
    - Web 版（GitHub Pages）はリポジトリのファイルをそのまま公開し、Vercel では `npm run build`（取り除かない）を使う
 2. 既定ブランチなら、Release `android-latest` の `sakanahen.apk` を差し替え（動作確認用・テスト広告）
    - リリース画面: https://github.com/techgymjp/sakanahen/releases/tag/android-latest （QR コード: `docs/apk-qr.png`）
@@ -45,7 +46,7 @@
    ![APK のリリース画面の QR コード](docs/apk-qr.png)
 3. GitHub Secrets に署名鍵（`ANDROID_KEYSTORE_BASE64` / `ANDROID_KEYSTORE_PASSWORD` / `ANDROID_KEY_ALIAS` / `ANDROID_KEY_PASSWORD`）があれば、本番広告で署名付き AAB を作り Artifact に上げる
 
-AdMob のアプリ ID は `android/app/src/main/res/values/strings.xml` の `admob_app_id`、本番の広告ユニット ID は `ads.js` の `UNITS.android.production` にあります。
+AdMob のアプリ ID は `android/app/src/main/res/values/strings.xml` の `admob_app_id`、本番の広告ユニット ID は `scripts/ad-units.js` の `android.production` にあります。
 動作確認用 APK はどれもテスト広告、Google Play 用の AAB は本番の広告です（広告ユニット ID が空の種類は出さない）。
 
 手元で試すとき: `npm install` → `npm run android:sync` → `npm run android:open`（Android Studio が必要）。
@@ -59,7 +60,7 @@ Android 版と同じ Capacitor のプロジェクトに `ios/` を足して作�
 - アプリ名はホーム画面で「さかなへん」（英語の端末では Sakanahen）
 - 画面の上下は iPhone のカメラの切り欠き（Dynamic Island）とホームバーをよけて表示する
 - 広告は Android と同じルール。起動時に App Tracking Transparency の確認を出す
-- AdMob の iOS 用の ID は `ios/App/App/Info.plist`（`GADApplicationIdentifier`）と `ads.js` の `UNITS.ios.production`（広告ユニット）
+- AdMob の iOS 用の ID は `ios/App/App/Info.plist`（`GADApplicationIdentifier`）と `scripts/ad-units.js` の `ios.production`（広告ユニット）
 - GitHub Actions: `.github/workflows/ios.yml` で push のたびに Xcode でビルドできるかを確認（署名なし）、`.github/workflows/ios-release.yml` で本番広告の設定でビルドして TestFlight にアップロード（ビルド番号は実行回数 + 100。iOS の Secrets を登録するまでは何もしない）
 - ビルドと App Store への提出は Mac の Xcode で行う。手順は `docs/IOS_BUILD.md`
 - App Store 用の掲載文と画像は `docs/store/ios/`（スクリーンショット 1206×2622 縦向き 日英各 4 枚、ヘッダ 3840×1646、検索結果 3840×2560）

@@ -490,7 +490,9 @@ document.addEventListener('visibilitychange', () => {
   }
 });
 
+// android-only:start
 // Android の戻るボタン: 出題中は一時停止(一時停止中なら再開)、タイトル・結果画面ではアプリを閉じる
+// （iOS 用のビルドではこの範囲ごと取り除く）
 if (plugin('App')) {
   plugin('App').addListener('backButton', () => {
     if (adBusy) return;
@@ -502,6 +504,7 @@ if (plugin('App')) {
     else show('screen-title');
   });
 }
+// android-only:end
 
 // web-only:start
 // Web 版だけ、Android アプリ（Google Play）へのリンクを出す（アプリ用のビルドではこの範囲ごと取り除く）

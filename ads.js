@@ -1,43 +1,15 @@
 // Google AdMob 広告(Android / iOS アプリのときだけ動く。Web 版では何もしない)
 // 構成は techgymjp/jackal の ads.js と同じ。リワード・インタースティシャル・バナーを使う
+// 広告ユニット ID は、アプリ用のビルドが ads-config.js（window.AD_CONFIG）に、そのアプリの分だけを書き込む
+// （ID の一覧は scripts/ad-units.js。アプリには入らない）。AD_CONFIG がない Web 版では何もしない
 window.Ads = (() => {
-  // 空の種類は本番ビルド(ストア用)では出さない
-  const UNITS = {
-    android: {
-      // Google 公式のテスト用広告ユニット
-      test: {
-        interstitial: 'ca-app-pub-3940256099942544/1033173712',
-        rewarded: 'ca-app-pub-3940256099942544/5224354917',
-        banner: 'ca-app-pub-3940256099942544/6300978111',
-      },
-      // 本番の広告ユニット(AdMob の Android アプリ「さかなへんクイズ」)
-      production: {
-        interstitial: 'ca-app-pub-6411535997477460/3220594000',
-        rewarded: 'ca-app-pub-6411535997477460/5542011722',
-        banner: 'ca-app-pub-6411535997477460/7159839012',
-      },
-    },
-    ios: {
-      test: {
-        interstitial: 'ca-app-pub-3940256099942544/4411468910',
-        rewarded: 'ca-app-pub-3940256099942544/1712485313',
-        banner: 'ca-app-pub-3940256099942544/2934735716',
-      },
-      // 本番の広告ユニット(AdMob の iOS アプリ「さかなへんクイズ」)
-      production: {
-        interstitial: 'ca-app-pub-6411535997477460/3832985449',
-        rewarded: 'ca-app-pub-6411535997477460/1392408958',
-        banner: 'ca-app-pub-6411535997477460/6106000383',
-      },
-    },
-  };
   const RETRY_MS = 20000;      // 読み込みに失敗したら少し待って再挑戦する
+  const cfg = window.AD_CONFIG;
   const cap = window.Capacitor;
   const native = !!(cap && cap.isNativePlatform && cap.isNativePlatform());
-  let AdMob = native && cap.Plugins ? cap.Plugins.AdMob : null;
-  const platform = native && cap.getPlatform && cap.getPlatform() === 'ios' ? 'ios' : 'android';
-  const testing = window.AD_MODE !== 'production';
-  const ids = UNITS[platform][testing ? 'test' : 'production'];
+  let AdMob = cfg && native && cap.Plugins ? cap.Plugins.AdMob : null;
+  const testing = !cfg || cfg.mode !== 'production';
+  const ids = cfg ? cfg.units : {};
   // 広告ユニット ID がある種類だけ使う(1 つもなければ広告を使わない)
   const has = (kind) => !!ids[kind];
   if (!has('interstitial') && !has('rewarded') && !has('banner')) AdMob = null;
@@ -98,14 +70,15 @@ window.Ads = (() => {
     } catch (e) {
       ready = true;
     }
+    // ios-only:start
     // iOS では、広告用の ID を使ってよいか(App Tracking Transparency)を利用者に確認する。
     // 同意確認のあとに一度だけ出る。断られても広告は出せる(パーソナライズされないだけ)
-    if (platform === 'ios') {
-      try {
-        const { status } = await AdMob.trackingAuthorizationStatus();
-        if (status === 'notDetermined') await AdMob.requestTrackingAuthorization();
-      } catch (e) { /* 確認できなくても広告は続ける */ }
-    }
+    // （Android 用のビルドではこの範囲ごと取り除く）
+    try {
+      const { status } = await AdMob.trackingAuthorizationStatus();
+      if (status === 'notDetermined') await AdMob.requestTrackingAuthorization();
+    } catch (e) { /* 確認できなくても広告は続ける */ }
+    // ios-only:end
     let rewarded = false;
     AdMob.addListener('interstitialAdDismissed', () => finish('inter'));
     AdMob.addListener('interstitialAdFailedToShow', () => finish('inter'));

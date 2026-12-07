@@ -101,11 +101,13 @@ const TEXT = {
     rankRow: (c, t) => `${c}問 / ${t}秒`,
     rankEmpty: 'まだ記録がないよ。',
     shareLabel: '結果をシェアしよう！',
-    shareX: '𝕏 ポスト',
     shareMore: 'その他',
+    // web-only:start
+    shareX: '𝕏 ポスト',
     copy: 'リンクをコピー',
     copied: 'コピーしました！',
     copyFailed: 'コピーできませんでした',
+    // web-only:end
     shareText: (total, c, t, r) => `さかなへんクイズで ${total}問中${c}問正解！ タイム${t}秒${r ? `（やり直し${r}回）` : ''}🐟 #さかなへんクイズ`,
     shareApp: '📤 結果をシェア',
     best: (c, t) => `ベスト：${c}問 / ${t}秒`,
@@ -167,11 +169,13 @@ const TEXT = {
     rankRow: (c, t) => `${c} correct / ${t}s`,
     rankEmpty: 'No records yet.',
     shareLabel: 'Share your result!',
-    shareX: '𝕏 Post',
     shareMore: 'More',
+    // web-only:start
+    shareX: '𝕏 Post',
     copy: 'Copy link',
     copied: 'Copied!',
     copyFailed: 'Could not copy',
+    // web-only:end
     shareText: (total, c, t, r) => `I got ${c}/${total} on the Sakanahen Kanji Quiz in ${t}s${r ? ` (${r} retr${r === 1 ? 'y' : 'ies'})` : ''} 🐟 #さかなへんクイズ`,
     shareApp: '📤 Share result',
     best: (c, t) => `Best: ${c} correct / ${t}s`,

@@ -294,11 +294,13 @@ h2, h3 { text-align: center; margin: 0 0 10px; }
   box-shadow: 0 4px 0 rgba(0,0,0,.25);
 }
 .share-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0,0,0,.25); }
+.share-btn.more { background: var(--purple); }
+/* web-only:start */
 .share-btn.x { background: #000; }
 .share-btn.line { background: #06c755; }
 .share-btn.fb { background: #1877f2; }
-.share-btn.more { background: var(--purple); }
 .share-btn.copy { background: var(--card); color: var(--ink); }
+/* web-only:end */
 .share-btn[hidden] { display: none; }
 
 /* ---- 図鑑 ---- */
