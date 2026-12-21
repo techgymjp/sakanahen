@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ko の端末でのアプリ名（Google Play の登録名に合わせる） -->
+    <string name="app_name">사카나헨</string>
+    <string name="title_activity_main">사카나헨</string>
+</resources>

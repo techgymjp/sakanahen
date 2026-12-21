@@ -1,0 +1,183 @@
+{
+"ja-JP": {
+"shot": "ja",
+"font": "Noto Sans JP",
+"title": "さかなへんクイズ：魚へん難読漢字の読み4択",
+"c": [
+"魚へん漢字の4択クイズ\n全20問",
+"ニセ漢字の中から\n本物を見抜け！",
+"正解数とタイムで\n自己ベストに挑戦",
+"難読の魚へん漢字、\nなんと読む？",
+"ランキングと\nふりかえりで復習"
+]
+},
+"en-US": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Fish Kanji Quiz",
+"c": [
+"Fish kanji quiz: 20 questions, 4 choices",
+"Spot the real kanji among the fakes",
+"Answer fast: score and time both count",
+"Hard mode: guess what rare fish kanji mean",
+"Check your rank and review every answer"
+]
+},
+"es-419": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: kanji de peces",
+"c": [
+"Quiz de kanji de peces: 20 preguntas, 4 opciones",
+"Encuentra el kanji real entre los falsos",
+"Responde rápido: cuentan aciertos y tiempo",
+"Nivel difícil: adivina qué significan kanji raros",
+"Mira tu ranking y repasa tus respuestas"
+]
+},
+"pt-BR": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Kanji de Peixes",
+"c": [
+"Quiz de kanji de peixes: 20 perguntas, 4 opções",
+"Ache o kanji verdadeiro entre os falsos",
+"Responda rápido: valem acertos e tempo",
+"Nível difícil: adivinhe o sentido de kanji raros",
+"Veja seu ranking e revise suas respostas"
+]
+},
+"de-DE": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Fisch-Kanji-Quiz",
+"c": [
+"Fisch-Kanji-Quiz: 20 Fragen, 4 Antworten",
+"Finde das echte Kanji unter den Fälschungen",
+"Schnell antworten: Punkte und Zeit zählen",
+"Schwer: Was bedeuten seltene Fisch-Kanji?",
+"Rangliste ansehen und Antworten wiederholen"
+]
+},
+"fr-FR": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen : kanji des poissons",
+"c": [
+"Quiz de kanji de poissons : 20 questions, 4 choix",
+"Trouvez le vrai kanji parmi les faux",
+"Répondez vite : score et temps comptent",
+"Difficile : devinez le sens de kanji rares",
+"Votre classement et la révision de vos réponses"
+]
+},
+"it-IT": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: kanji dei pesci",
+"c": [
+"Quiz di kanji dei pesci: 20 domande, 4 scelte",
+"Trova il kanji vero tra quelli falsi",
+"Rispondi in fretta: contano punti e tempo",
+"Difficile: indovina il significato di kanji rari",
+"Guarda la classifica e ripassa le risposte"
+]
+},
+"ko-KR": {
+"shot": "en",
+"font": "Noto Sans KR",
+"title": "사카나헨: 물고기 한자 퀴즈",
+"c": [
+"물고기 한자 4지선다 퀴즈\n20문제",
+"가짜 한자 속에서\n진짜를 찾아라!",
+"정답 수와 시간으로\n최고 기록에 도전",
+"어려운 물고기 한자,\n무슨 뜻일까?",
+"순위 확인과 오답 복습"
+]
+},
+"zh-TW": {
+"shot": "en",
+"font": "Noto Sans TC",
+"title": "Sakanahen：魚部漢字測驗",
+"c": [
+"魚部漢字四選一測驗\n共20題",
+"從假漢字中\n找出真正的字！",
+"答對題數與時間\n挑戰最佳紀錄",
+"難讀的魚部漢字\n是什麼意思？",
+"查看排名，回顧每一題"
+]
+},
+"id": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Kuis Kanji Ikan",
+"c": [
+"Kuis kanji ikan: 20 soal, 4 pilihan",
+"Temukan kanji asli di antara yang palsu",
+"Jawab cepat: skor dan waktu dihitung",
+"Mode sulit: tebak arti kanji ikan langka",
+"Lihat peringkat dan ulas jawabanmu"
+]
+},
+"ru-RU": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: кандзи рыб",
+"c": [
+"Викторина по кандзи рыб: 20 вопросов, 4 ответа",
+"Найди настоящий кандзи среди подделок",
+"Отвечай быстро: важны очки и время",
+"Сложно: угадай значение редких кандзи",
+"Смотри рейтинг и повторяй ответы"
+]
+},
+"vi": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Kanji Bộ Ngư",
+"c": [
+"Đố vui Kanji bộ Ngư: 20 câu, 4 lựa chọn",
+"Tìm chữ Kanji thật giữa những chữ giả",
+"Trả lời nhanh: tính cả điểm và thời gian",
+"Khó: đoán nghĩa Kanji cá hiếm gặp",
+"Xem xếp hạng và ôn lại câu trả lời"
+]
+},
+"tr-TR": {
+"shot": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Balık Kanjileri",
+"c": [
+"Balık kanjisi testi: 20 soru, 4 seçenek",
+"Sahteler arasından gerçek kanjiyi bul",
+"Hızlı cevapla: puan ve süre önemli",
+"Zor seviye: nadir kanjilerin anlamını tahmin et",
+"Sıralamanı gör, cevaplarını gözden geçir"
+]
+},
+"th": {
+"shot": "en",
+"font": "Noto Sans Thai",
+"title": "Sakanahen: ทายคันจิปลา",
+"c": [
+"ควิซคันจิปลา\n20 ข้อ 4 ตัวเลือก",
+"หาคันจิตัวจริง\nท่ามกลางตัวปลอม",
+"ตอบให้ไว\nทั้งคะแนนและเวลามีผล",
+"ระดับยาก:\nทายความหมายคันจิปลาที่หายาก",
+"ดูอันดับและ\nทบทวนคำตอบของคุณ"
+]
+},
+"ar": {
+"shot": "en",
+"font": "Noto Sans Arabic",
+"rtl": true,
+"title": "ساكاناهين: كانجي الأسماك",
+"c": [
+"اختبار كانجي الأسماك:\n20 سؤالًا و4 خيارات",
+"اعثر على الكانجي الحقيقي\nبين المزيفة",
+"أجب بسرعة:\nالنتيجة والوقت مهمّان",
+"مستوى صعب:\nخمّن معنى كانجي نادرة",
+"شاهد ترتيبك\nوراجع إجاباتك"
+]
+}
+}

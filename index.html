@@ -5,19 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>さかなへんクイズ</title>
 <meta name="description" content="魚へんの漢字を当てる4択クイズ。全20問、正解数とスピードで勝負！">
+<!-- web-only -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="さかなへんクイズ">
 <meta property="og:description" content="魚へんの漢字を当てる4択クイズ。全20問、正解数とスピードで勝負！">
 <meta property="og:url" content="https://techgymjp.github.io/sakanahen/">
 <meta name="twitter:card" content="summary">
+<!-- /web-only -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+KR:wght@700;900&family=Noto+Sans+TC:wght@700;900&family=Noto+Sans+Thai:wght@700;900&family=Noto+Sans+Arabic:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="sea" id="sea" aria-hidden="true"></div>
-<button id="btn-lang" class="lang">EN</button>
+<label id="btn-lang" class="lang"><span aria-hidden="true">🌐</span><select id="sel-lang" aria-label="Language"></select></label>
 <button id="btn-mute" class="mute" aria-label="音のオン・オフ">🔊</button>
 <main id="app">
 
@@ -143,6 +145,21 @@
 
 </main>
 <script src="data.js"></script>
+<script src="lang/ja.js"></script>
+<script src="lang/en.js"></script>
+<script src="lang/es.js"></script>
+<script src="lang/pt.js"></script>
+<script src="lang/de.js"></script>
+<script src="lang/fr.js"></script>
+<script src="lang/it.js"></script>
+<script src="lang/ko.js"></script>
+<script src="lang/zh-TW.js"></script>
+<script src="lang/id.js"></script>
+<script src="lang/ru.js"></script>
+<script src="lang/vi.js"></script>
+<script src="lang/tr.js"></script>
+<script src="lang/th.js"></script>
+<script src="lang/ar.js"></script>
 <script src="i18n.js"></script>
 <script src="sound.js"></script>
 <script src="ads-config.js"></script>

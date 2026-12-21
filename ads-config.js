@@ -1,4 +1,4 @@
-// 広告の動作モード。
-// 'test' … Google のテスト広告を表示（動作確認用 APK。自分でタップしても問題ない）
-// 'production' … 本番の広告を表示（Google Play 用の .aab をビルドするときに scripts/build-web.js が書き換える）
-window.AD_MODE = 'test';
+// 広告の設定。Web 版では広告を使わないので空のまま。
+// アプリ用のビルド（npm run build:app）では、scripts/build-web.js がこのファイルを
+// そのアプリ（android / ios）と広告モード（test / production）の 1 組分の広告ユニット ID で書き換える
+window.AD_CONFIG = null;
