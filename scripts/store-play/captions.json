@@ -1,0 +1,206 @@
+{
+"_order": [
+"easy",
+"correct",
+"hard",
+"result",
+"zukan",
+"title"
+],
+"ja-JP": {
+"lang": "ja",
+"font": "Noto Sans JP",
+"title": "さかなへんクイズ：魚へん難読漢字の読み4択",
+"c": [
+"本物の漢字はどれ？",
+"遊んで覚える\n魚へん漢字",
+"難読漢字の\n読みに挑戦",
+"全20問\n正解数とタイムで勝負",
+"魚へん漢字177字の\n図鑑つき",
+"すきま時間の\n漢字クイズ"
+]
+},
+"en-US": {
+"lang": "en",
+"font": "Noto Sans",
+"title": "Sakanahen: Fish Kanji Quiz",
+"c": [
+"Real kanji or fake?",
+"Learn Japanese fish kanji as you play",
+"Guess what rare kanji mean",
+"20 questions: beat your score and time",
+"Kanji list of 177 fish kanji",
+"A quick Japanese kanji quiz"
+]
+},
+"es-419": {
+"lang": "es",
+"font": "Noto Sans",
+"title": "Sakanahen: kanji de peces",
+"c": [
+"¿Kanji real o falso?",
+"Aprende kanji japoneses de peces jugando",
+"Adivina el significado de kanji raros",
+"20 preguntas: supera tu puntaje y tiempo",
+"Lista con 177 kanji de peces",
+"Un quiz rápido de kanji japonés"
+]
+},
+"pt-BR": {
+"lang": "pt",
+"font": "Noto Sans",
+"title": "Sakanahen: Kanji de Peixes",
+"c": [
+"Kanji real ou falso?",
+"Aprenda kanji japonês de peixes jogando",
+"Adivinhe o significado de kanji raros",
+"20 perguntas: supere sua pontuação e tempo",
+"Lista com 177 kanji de peixes",
+"Um quiz rápido de kanji japonês"
+]
+},
+"de-DE": {
+"lang": "de",
+"font": "Noto Sans",
+"title": "Sakanahen: Fisch-Kanji-Quiz",
+"c": [
+"Echtes Kanji oder Fälschung?",
+"Japanische Fisch-Kanji spielend lernen",
+"Errate die Bedeutung seltener Kanji",
+"20 Fragen: Schlag deine Punkte und Zeit",
+"Kanji-Liste mit 177 Fisch-Kanji",
+"Ein schnelles Quiz zu japanischen Kanji"
+]
+},
+"fr-FR": {
+"lang": "fr",
+"font": "Noto Sans",
+"title": "Sakanahen : kanji des poissons",
+"c": [
+"Vrai ou faux kanji ?",
+"Apprenez les kanji japonais des poissons en jouant",
+"Devinez le sens de kanji rares",
+"20 questions : battez votre score et votre temps",
+"Liste de 177 kanji de poissons",
+"Un quiz rapide de kanji japonais"
+]
+},
+"it-IT": {
+"lang": "it",
+"font": "Noto Sans",
+"title": "Sakanahen: kanji dei pesci",
+"c": [
+"Kanji vero o falso?",
+"Impara i kanji giapponesi dei pesci giocando",
+"Indovina il significato di kanji rari",
+"20 domande: batti punteggio e tempo",
+"Elenco di 177 kanji dei pesci",
+"Un quiz veloce sui kanji giapponesi"
+]
+},
+"ko-KR": {
+"lang": "ko",
+"font": "Noto Sans KR",
+"title": "사카나헨: 물고기 한자 퀴즈",
+"c": [
+"진짜 한자는 어느 것?",
+"놀면서 배우는 일본 물고기 한자",
+"어려운 한자의 뜻을 맞혀 보세요",
+"20문제, 점수와 시간으로 승부",
+"물고기 한자 177자 도감",
+"짧은 시간에 즐기는 일본어 한자 퀴즈"
+]
+},
+"zh-TW": {
+"lang": "zh-TW",
+"font": "Noto Sans TC",
+"title": "Sakanahen：魚部漢字測驗",
+"c": [
+"哪個才是真漢字？",
+"邊玩邊學\n日本魚部漢字",
+"猜猜\n難讀漢字的意思",
+"共20題\n比答對數和時間",
+"收錄177個\n魚部漢字圖鑑",
+"輕鬆玩的\n日文漢字測驗"
+]
+},
+"id": {
+"lang": "id",
+"font": "Noto Sans",
+"title": "Sakanahen: Kuis Kanji Ikan",
+"c": [
+"Kanji asli atau palsu?",
+"Belajar kanji ikan Jepang sambil bermain",
+"Tebak arti kanji yang langka",
+"20 soal: kalahkan skor dan waktumu",
+"Daftar 177 kanji ikan",
+"Kuis kanji Jepang yang singkat"
+]
+},
+"ru-RU": {
+"lang": "ru",
+"font": "Noto Sans",
+"title": "Sakanahen: кандзи рыб",
+"c": [
+"Настоящий кандзи или подделка?",
+"Учи японские кандзи рыб в игре",
+"Угадай значение редких кандзи",
+"20 вопросов: побей свой счёт и время",
+"Список из 177 кандзи рыб",
+"Быстрая викторина по японским кандзи"
+]
+},
+"vi": {
+"lang": "vi",
+"font": "Noto Sans",
+"title": "Sakanahen: Kanji Bộ Ngư",
+"c": [
+"Kanji thật hay giả?",
+"Vừa chơi vừa học Kanji cá tiếng Nhật",
+"Đoán nghĩa của Kanji khó",
+"20 câu: phá kỷ lục điểm và thời gian",
+"Danh sách 177 chữ Kanji bộ Ngư",
+"Đố vui Kanji tiếng Nhật ngắn gọn"
+]
+},
+"tr-TR": {
+"lang": "tr",
+"font": "Noto Sans",
+"title": "Sakanahen: Balık Kanjileri",
+"c": [
+"Gerçek kanji mi, sahte mi?",
+"Oynayarak Japonca balık kanjileri öğren",
+"Nadir kanjilerin anlamını tahmin et",
+"20 soru: puanını ve süreni geç",
+"177 balık kanjisi içeren liste",
+"Kısa bir Japonca kanji testi"
+]
+},
+"th": {
+"lang": "th",
+"font": "Noto Sans Thai",
+"title": "Sakanahen: ทายคันจิปลา",
+"c": [
+"คันจิตัวไหนของจริง?",
+"เล่นไปเรียนไป\nคันจิปลาภาษาญี่ปุ่น",
+"ทายความหมาย\nคันจิที่อ่านยาก",
+"20 ข้อ\nแข่งทั้งคะแนนและเวลา",
+"รวมคันจิปลา\n177 ตัว",
+"ควิซคันจิญี่ปุ่น\nเล่นสั้น ๆ"
+]
+},
+"ar": {
+"lang": "ar",
+"font": "Noto Sans Arabic",
+"rtl": true,
+"title": "ساكاناهين: كانجي الأسماك",
+"c": [
+"كانجي حقيقي أم مزيف؟",
+"تعلّم كانجي الأسماك\nاليابانية باللعب",
+"خمّن معنى\nكانجي نادرة",
+"20 سؤالًا:\nحطّم نتيجتك ووقتك",
+"قائمة تضم\n177 كانجي للأسماك",
+"اختبار كانجي\nياباني سريع"
+]
+}
+}

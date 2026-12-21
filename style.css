@@ -32,7 +32,7 @@ body {
   color: var(--ink);
   background: linear-gradient(180deg, var(--sea1) 0%, var(--sea2) 100%) fixed;
   background-color: var(--sea2);
-  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Noto Sans JP", "Noto Sans KR", "Noto Sans TC", "Noto Sans Thai", "Noto Sans Arabic", sans-serif;
   overflow-x: hidden;
 }
 
@@ -141,8 +141,17 @@ button:disabled { cursor: default; }
 }
 .lang {
   position: fixed; top: calc(12px + env(safe-area-inset-top)); left: calc(12px + env(safe-area-inset-left)); z-index: 5;
-  height: 48px; padding: 0 16px; font-size: 1rem;
+  height: 48px; padding: 0 14px; display: flex; align-items: center; gap: 4px;
+  border-radius: 999px; background: var(--card); color: var(--ink); box-shadow: 0 5px 0 var(--shadow);
+  font-weight: 900; font-size: 1rem; cursor: pointer;
 }
+.lang select {
+  appearance: none; -webkit-appearance: none; border: none; background: transparent; color: inherit;
+  font: inherit; font-weight: 900; max-width: 9.5em; padding: 0 2px; cursor: pointer;
+}
+.lang::after { content: "▾"; font-size: .8rem; }
+/* アラビア語（右から左）でも、ボタンの位置と漢字の組み立ては左右を入れ替えない */
+html[dir="rtl"] .kc, html[dir="rtl"] .hud { direction: ltr; }
 .lang[hidden] { display: none; }
 
 h2, h3 { text-align: center; margin: 0 0 10px; }
@@ -182,6 +191,7 @@ h2, h3 { text-align: center; margin: 0 0 10px; }
 .progress { height: 14px; background: rgba(255,255,255,.35); border-radius: 999px; margin: 14px 0 6px; overflow: hidden; border: 3px solid #fff; }
 #progress-bar { height: 100%; width: 0; background: repeating-linear-gradient(-45deg, var(--yellow) 0 10px, #ffbe0b 10px 20px); transition: width .4s cubic-bezier(.2, 1.4, .4, 1); }
 .question { font-size: 1.25rem; text-align: center; margin: 0; font-weight: 700; }
+.question .qn { white-space: nowrap; }
 .question b { display: inline-block; font-size: 2rem; color: var(--accent); margin: 0 .1em; animation: pop-in .4s cubic-bezier(.2, 1.8, .4, 1); }
 .q-kanji {
   display: block; font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 500;

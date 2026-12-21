@@ -103,7 +103,8 @@ let timerId = null;
 function startGame() {
   const qs = [
     ...shuffle(EASY).slice(0, EASY_COUNT).map(makeEasyQuestion),
-    ...shuffle(HARD_QUIZ).slice(0, HARD_COUNT).map(makeHardQuestion),
+    // その言語の名前に出題の漢字がそのまま入っている（中国語の「鯡魚」など）と答えが分かってしまうので出さない
+    ...shuffle(HARD_QUIZ.filter((e) => !nameOf(e.y[0]).includes(e.k))).slice(0, HARD_COUNT).map(makeHardQuestion),
   ];
   game = { qs, index: 0, correct: 0, elapsed: 0, qStart: 0, qBase: 0, answers: [], redoUsed: 0, phase: 'question' };
   Sound.start();
@@ -131,8 +132,11 @@ function showQuestion() {
 
   const qt = $('q-text');
   if (q.level === 'easy') {
-    qt.innerHTML = T().easyQ;
-    qt.querySelector('b').textContent = nameOf(q.item.y[0]);
+    // 名前と前後のかっこ・句読点が別の行に分かれないように、ひとまとまりにする
+    qt.innerHTML = T().easyQ.replace(/((?:[「『“„«"'(（]\u00a0?)?)<b><\/b>([\u00a0」』”“»"')）?？!！؟]*)/, '<span class="qn">$1<b></b>$2</span>');
+    // 名前に答えの漢字が入っている言語（中国語の「鮪魚」など）では、日本語の読みとローマ字で出す
+    const name = nameOf(q.item.y[0]);
+    qt.querySelector('b').textContent = name.includes(q.item.k) ? `${q.item.y[0]} (${romaji(q.item.y[0])})` : name;
   } else {
     qt.innerHTML = '<span class="q-kanji"></span>' + T().hardQ;
     qt.querySelector('.q-kanji').textContent = q.item.k;
@@ -443,23 +447,33 @@ function applyLang() {
   renderBest();
   $('privacyLink').href = t.privacyUrl;
   document.documentElement.lang = lang;
+  document.documentElement.dir = langInfo().dir || 'ltr';
+  $('sel-lang').value = lang;
   document.title = t.title;
   document.querySelectorAll('[data-t]').forEach((el) => { el.innerHTML = t[el.dataset.t]; });
   $('rules').innerHTML = t.rules.map((r) => `<li>${r}</li>`).join('');
-  $('btn-lang').textContent = t.langBtn;
   $('btn-mute').setAttribute('aria-label', t.mute);
 }
 
 // ---- 初期化 ----
 makeSea();
 applyLang();
-$('btn-lang').addEventListener('click', () => {
-  setLang(lang === 'ja' ? 'en' : 'ja');
+// タイトル画面の言語メニュー（各言語の名前で並べる）
+for (const code of LANG_CODES) {
+  const o = document.createElement('option');
+  o.value = code;
+  o.textContent = langInfo(code).label;
+  $('sel-lang').appendChild(o);
+}
+$('sel-lang').value = lang;
+$('sel-lang').addEventListener('change', (e) => {
+  Sound.tap();
+  setLang(e.target.value);
   applyLang();
 });
 $('btn-mute').textContent = Sound.muted ? '🔇' : '🔊';
 $('btn-mute').addEventListener('click', () => { $('btn-mute').textContent = Sound.toggle() ? '🔇' : '🔊'; });
-document.querySelectorAll('#btn-zukan, #btn-home, #btn-lang, #btn-howto-back, #btn-pause, #btn-pause-home, #btn-resume, #redo-next, [data-home], [data-go], .share-btn').forEach((b) => b.addEventListener('click', () => Sound.tap()));
+document.querySelectorAll('#btn-zukan, #btn-home, #btn-howto-back, #btn-pause, #btn-pause-home, #btn-resume, #redo-next, [data-home], [data-go], .share-btn').forEach((b) => b.addEventListener('click', () => Sound.tap()));
 document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => {
   if (b.dataset.go === 'screen-rank') renderRanking();
   show(b.dataset.go);

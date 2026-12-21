@@ -80,3 +80,11 @@ python3 tools/gen.py ids.txt data.js
 著作権はテックジム株式会社に帰属します（All rights reserved）。許可なく複製・改変・再配布すること、Web サイトやアプリ（Google Play・App Store など）として公開・販売すること、名前・アイコン・画像を使うことを禁止します。
 テックジムの受講生が学習目的で複製・改変することは許可しますが、アプリストアでの公開・広告の掲載・販売などの商用利用は禁止し、著作権表示を残してください。詳しくは `LICENSE` を見てください。
 
+
+## 15 言語対応
+
+- 文言は `lang/<言語>.js`（ja, en, es, pt, de, fr, it, ko, zh-TW, id, ru, vi, tr, th, ar）。`lang/en.js` がひな形で、`node scripts/check-lang.js` でキーと魚の名前（122 語）がそろっているか確かめる
+- 端末の言語で自動選択し、タイトル画面左上の 🌐 メニューで切り替える。アラビア語は右から左（`dir="rtl"`）
+- 魚の名前に出題の漢字がそのまま入る言語（中国語の「鮪魚」など）では、お馴染み問題は日本語の読み＋ローマ字で出し、難読問題からはその字を外す
+- Android のアプリ名は `android/app/src/main/res/values-<言語>/strings.xml`
+- Google Play 用のストア画像（各言語のゲーム画面＋見出し）は `docs/store/play/<locale>/`。作り直すときは `scripts/store-play/`（capture.js で撮影 → compose.js で合成、見出しは captions.json）

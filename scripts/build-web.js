@@ -6,8 +6,8 @@ const root = path.join(__dirname, '..');
 const out = path.join(root, 'www');
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out);
-for (const item of ['index.html', 'style.css', 'data.js', 'i18n.js', 'sound.js', 'ads.js', 'game.js']) {
-  fs.cpSync(path.join(root, item), path.join(out, item));
+for (const item of ['index.html', 'style.css', 'data.js', 'i18n.js', 'sound.js', 'ads.js', 'game.js', 'lang']) {
+  fs.cpSync(path.join(root, item), path.join(out, item), { recursive: true });
 }
 // アプリ（Android / iOS）に同梱するときは、Web 版だけの部分（Google Play へのリンクなど）を取り除く。
 // iOS の審査では、端末によって出し分ける機能は「審査中に隠した機能」（Guideline 5.6）と見なされるため、
@@ -33,7 +33,8 @@ if (appBuild) {
   const js = (tag) => new RegExp(`[ \\t]*// ${tag}:start[\\s\\S]*?// ${tag}:end\\n?`, 'g');
   strip('index.html', /[ \t]*<!-- web-only -->[\s\S]*?<!-- \/web-only -->\n?/g, 'web-only');
   strip('game.js', js('web-only'), 'web-only');
-  strip('i18n.js', js('web-only'), 'web-only');
+  // 各言語の文言ファイル（lang/<言語>.js）にある Web 版だけの文言（シェアボタン・Google Play へのリンク）
+  for (const f of fs.readdirSync(path.join(out, 'lang'))) strip(`lang/${f}`, js('web-only'), 'web-only');
   strip('style.css', /[ \t]*\/\* web-only:start \*\/[\s\S]*?\/\* web-only:end \*\/\n?/g, 'web-only');
   // ほかの OS 向けのコードも入れない（iOS 版に Android の戻るボタン処理、Android 版に iOS の ATT 処理を残さない）
   if (platform === 'ios') strip('game.js', js('android-only'), 'android-only');
@@ -46,7 +47,8 @@ if (appBuild) {
   const other = platform === 'ios' ? 'android' : 'ios';
   const units = require('./ad-units');
   const otherIds = [...Object.values(units[other].test), ...Object.values(units[other].production)];
-  for (const rel of ['index.html', 'game.js', 'i18n.js', 'style.css', 'ads.js', 'sound.js', 'data.js']) {
+  const langFiles = fs.readdirSync(path.join(out, 'lang')).map((f) => `lang/${f}`);
+  for (const rel of ['index.html', 'game.js', 'i18n.js', 'style.css', 'ads.js', 'sound.js', 'data.js', ...langFiles]) {
     const text = fs.readFileSync(path.join(out, rel), 'utf8');
     if (/play\.google\.com|web-only|store-link|storeLink|share-x|share-copy|og:|twitter:|x\.com\/intent|social-plugins\.line|facebook\.com\/sharer|clipboard|getPlatform|-only:/.test(text)) {
       console.error(`${rel} に Web 版だけ・ほかの OS だけの部分が残っています`);

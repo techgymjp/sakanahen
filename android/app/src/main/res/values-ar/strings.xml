@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- ar の端末でのアプリ名（Google Play の登録名に合わせる） -->
+    <string name="app_name">ساكاناهين</string>
+    <string name="title_activity_main">ساكاناهين</string>
+</resources>
