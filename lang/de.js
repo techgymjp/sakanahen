@@ -74,7 +74,7 @@ window.LANGS.de = {
     copied: 'Kopiert!',
     copyFailed: 'Kopieren fehlgeschlagen',
     // web-only:end
-    shareText: (total, c, t, r) => `Ich habe beim Sakanahen-Fisch-Kanji-Quiz ${c}/${total} in ${t} s geschafft${r ? ` (${r} ${r === 1 ? 'Wiederholung' : 'Wiederholungen'})` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `Ich habe beim Sakanahen-Fisch-Kanji-Quiz ${c}/${total} in ${t} s geschafft${r ? ` (${r} ${r === 1 ? 'Wiederholung' : 'Wiederholungen'})` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Ergebnis teilen',
     best: (c, t) => `Bestwert: ${c} richtig / ${t} s`,
     privacy: 'Datenschutz',

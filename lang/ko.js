@@ -74,7 +74,7 @@ window.LANGS.ko = {
     copied: '복사했어요!',
     copyFailed: '복사하지 못했어요',
     // web-only:end
-    shareText: (total, c, t, r) => `사카나헨 물고기 한자 퀴즈에서 ${total}문제 중 ${c}문제 정답! 시간 ${t}초${r ? ` (다시 풀기 ${r}회)` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `사카나헨 물고기 한자 퀴즈에서 ${total}문제 중 ${c}문제 정답! 시간 ${t}초${r ? ` (다시 풀기 ${r}회)` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 결과 공유',
     best: (c, t) => `최고 기록: ${c}문제 / ${t}초`,
     privacy: '개인정보처리방침',

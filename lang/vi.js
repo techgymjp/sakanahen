@@ -74,7 +74,7 @@ window.LANGS.vi = {
     copied: 'Đã sao chép!',
     copyFailed: 'Không sao chép được',
     // web-only:end
-    shareText: (total, c, t, r) => `Mình đúng ${c}/${total} câu trong Sakanahen Đố Kanji Cá, mất ${t} giây${r ? ` (làm lại ${r} lần)` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `Mình đúng ${c}/${total} câu trong Sakanahen Đố Kanji Cá, mất ${t} giây${r ? ` (làm lại ${r} lần)` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Chia sẻ kết quả',
     best: (c, t) => `Kỷ lục: ${c} câu đúng / ${t} giây`,
     privacy: 'Chính sách quyền riêng tư',

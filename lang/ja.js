@@ -45,7 +45,7 @@ window.LANGS.ja = {
     copied: 'コピーしました！',
     copyFailed: 'コピーできませんでした',
     // web-only:end
-    shareText: (total, c, t, r) => `さかなへんクイズで ${total}問中${c}問正解！ タイム${t}秒${r ? `（やり直し${r}回）` : ''}🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `さかなへんクイズで ${total}問中${c}問正解！ タイム${t}秒${r ? `（やり直し${r}回）` : ''}🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 結果をシェア',
     best: (c, t) => `ベスト：${c}問 / ${t}秒`,
     privacy: 'プライバシーポリシー',

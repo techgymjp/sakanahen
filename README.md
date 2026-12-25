@@ -38,7 +38,7 @@
 1. `npm ci` → `APP_PLATFORM=android npm run build:app`（`www/` に Web ファイルをコピーし、`ads-config.js` と `build-info.js` を生成）→ `npx cap sync android` → `./gradlew assembleDebug`
    - `build:app` は、Web 版だけの部分（Google Play へのリンクと、Web 版のシェアボタン〔𝕏・LINE・Facebook・リンクをコピー〕。HTML は `<!-- web-only -->`〜`<!-- /web-only -->`、JS は `// web-only:start`〜`// web-only:end`、CSS は `/* web-only:start */`〜`/* web-only:end */` で囲む）を取り除き、`play.google.com` などが残っていたらビルドを止める。iOS の審査で「審査中に隠した機能」（Guideline 5.6）と見なされないようにするため（techgymjp/chabudai と同じ方法）
    - `APP_PLATFORM`（`android` / `ios`）が必須。その OS・そのモード（テスト / 本番）の広告ユニット ID だけを `scripts/ad-units.js` から `www/ads-config.js` に書き出し、ほかの OS だけの処理（`// android-only:start`〜`end` の戻るボタン、`// ios-only:start`〜`end` の ATT 確認）も取り除く。ほかの OS の広告 ID・`getPlatform`・Web 版用の OGP タグなどが残っていたらビルドを止める（Guideline 5.6 対策）
-   - Web 版（GitHub Pages）はリポジトリのファイルをそのまま公開し、Vercel では `npm run build`（取り除かない）を使う
+   - Web 版は GitHub Pages（https://techgymjp.github.io/sakanahen/）で、リポジトリのファイルをそのまま公開する。シェアボタンもこの URL を共有する。Vercel のプロジェクトは、Google Play・AdMob に登録済みの URL のために残してある（`vercel.json`、`npm run build` で取り除かずにビルド）
 2. 既定ブランチなら、Release `android-latest` の `sakanahen.apk` を差し替え（動作確認用・テスト広告）
    - リリース画面: https://github.com/techgymjp/sakanahen/releases/tag/android-latest （QR コード: `docs/apk-qr.png`）
    - APK 直接: https://github.com/techgymjp/sakanahen/releases/latest/download/sakanahen.apk

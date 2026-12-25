@@ -74,7 +74,7 @@ window.LANGS.en = {
     copied: 'Copied!',
     copyFailed: 'Could not copy',
     // web-only:end
-    shareText: (total, c, t, r) => `I got ${c}/${total} on the Sakanahen Kanji Quiz in ${t}s${r ? ` (${r} retr${r === 1 ? 'y' : 'ies'})` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `I got ${c}/${total} on the Sakanahen Kanji Quiz in ${t}s${r ? ` (${r} retr${r === 1 ? 'y' : 'ies'})` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Share result',
     best: (c, t) => `Best: ${c} correct / ${t}s`,
     privacy: 'Privacy policy',

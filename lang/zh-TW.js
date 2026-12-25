@@ -74,7 +74,7 @@ window.LANGS['zh-TW'] = {
     copied: '已複製！',
     copyFailed: '無法複製',
     // web-only:end
-    shareText: (total, c, t, r) => `我在 Sakanahen 魚部漢字測驗 ${total} 題中答對 ${c} 題！時間 ${t} 秒${r ? `（重答 ${r} 次）` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `我在 Sakanahen 魚部漢字測驗 ${total} 題中答對 ${c} 題！時間 ${t} 秒${r ? `（重答 ${r} 次）` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 分享成績',
     best: (c, t) => `最佳紀錄：${c} 題 / ${t} 秒`,
     privacy: '隱私權政策',
