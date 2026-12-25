@@ -74,7 +74,7 @@ window.LANGS.fr = {
     copied: 'Copié !',
     copyFailed: 'Copie impossible',
     // web-only:end
-    shareText: (total, c, t, r) => `J’ai eu ${c}/${total} au quiz Sakanahen (kanji des poissons) en ${t} s${r ? ` (${r} ${r === 1 ? 'reprise' : 'reprises'})` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `J’ai eu ${c}/${total} au quiz Sakanahen (kanji des poissons) en ${t} s${r ? ` (${r} ${r === 1 ? 'reprise' : 'reprises'})` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Partager',
     best: (c, t) => `Record : ${c} bonne${c > 1 ? 's' : ''} réponse${c > 1 ? 's' : ''} / ${t} s`,
     privacy: 'Confidentialité',

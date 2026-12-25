@@ -74,7 +74,7 @@ window.LANGS.th = {
     copied: 'คัดลอกแล้ว!',
     copyFailed: 'คัดลอกไม่ได้',
     // web-only:end
-    shareText: (total, c, t, r) => `ฉันตอบถูก ${c}/${total} ข้อใน Sakanahen ทายคันจิปลา ใช้เวลา ${t} วิ${r ? ` (เล่นซ้ำ ${r} ครั้ง)` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `ฉันตอบถูก ${c}/${total} ข้อใน Sakanahen ทายคันจิปลา ใช้เวลา ${t} วิ${r ? ` (เล่นซ้ำ ${r} ครั้ง)` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 แชร์ผล',
     best: (c, t) => `สถิติดีสุด: ถูก ${c} ข้อ / ${t} วิ`,
     privacy: 'นโยบายความเป็นส่วนตัว',

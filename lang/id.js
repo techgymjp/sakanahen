@@ -74,7 +74,7 @@ window.LANGS.id = {
     copied: 'Tersalin!',
     copyFailed: 'Gagal menyalin',
     // web-only:end
-    shareText: (total, c, t, r) => `Aku menjawab ${c}/${total} benar di Kuis Kanji Ikan Sakanahen dalam ${t} dtk${r ? ` (${r}x ulang)` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `Aku menjawab ${c}/${total} benar di Kuis Kanji Ikan Sakanahen dalam ${t} dtk${r ? ` (${r}x ulang)` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Bagikan hasil',
     best: (c, t) => `Terbaik: ${c} benar / ${t} dtk`,
     privacy: 'Kebijakan privasi',

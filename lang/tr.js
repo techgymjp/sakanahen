@@ -74,7 +74,7 @@ window.LANGS.tr = {
     copied: 'Kopyalandı!',
     copyFailed: 'Kopyalanamadı',
     // web-only:end
-    shareText: (total, c, t, r) => `Sakanahen: Balık Kanjileri testinde ${t} saniyede ${total} sorudan ${c} doğru yaptım${r ? ` (${r} tekrar)` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `Sakanahen: Balık Kanjileri testinde ${t} saniyede ${total} sorudan ${c} doğru yaptım${r ? ` (${r} tekrar)` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Sonucu paylaş',
     best: (c, t) => `Rekor: ${c} doğru / ${t} sn`,
     privacy: 'Gizlilik politikası',

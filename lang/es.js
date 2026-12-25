@@ -74,7 +74,7 @@ window.LANGS.es = {
     copied: '¡Copiado!',
     copyFailed: 'No se pudo copiar',
     // web-only:end
-    shareText: (total, c, t, r) => `Saqué ${c}/${total} en el quiz Sakanahen de kanji de peces en ${t} s${r ? ` (${r} reintento${r === 1 ? '' : 's'})` : ''} 🐟 #さかなへんクイズ`,
+    shareText: (total, c, t, r) => `Saqué ${c}/${total} en el quiz Sakanahen de kanji de peces en ${t} s${r ? ` (${r} reintento${r === 1 ? '' : 's'})` : ''} 🐟 #さかなへんクイズ #techgym`,
     shareApp: '📤 Compartir',
     best: (c, t) => `Mejor: ${c} acierto${c === 1 ? '' : 's'} / ${t} s`,
     privacy: 'Política de privacidad',

@@ -4,8 +4,8 @@ const TOTAL = 20;
 const EASY_COUNT = 8;              // 前半：お馴染み（ニセ漢字から選ぶ）
 const HARD_COUNT = TOTAL - EASY_COUNT; // 後半：難読（漢字を見て読みを選ぶ）
 const RANK_KEY = 'sakanahen-ranking';
-// シェアボタンで共有するURL（ゲームの紹介記事）
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-sakanahen/';
+// シェアボタンで共有するURL（Web 版のゲーム＝GitHub Pages）
+const SHARE_URL = 'https://techgymjp.github.io/sakanahen/';
 const ALL = [...EASY, ...HARD];
 // 難読問題に出すのは生き物の漢字だけ（生き物以外の字は図鑑のみ）
 const HARD_QUIZ = HARD.filter((e) => e.c !== 'other');
